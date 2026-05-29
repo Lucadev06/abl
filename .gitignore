@@ -1,0 +1,12 @@
+# Backend
+avl-backend/target/
+
+# Frontend
+avl-frontend/node_modules/
+avl-frontend/dist/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
